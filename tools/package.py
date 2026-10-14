@@ -77,7 +77,8 @@ def main():
                               (source / "info.json", "info.json"),
                               (source / "README.md", "README.md"),
                               (source / "CHANGELOG.md", "CHANGELOG.md"),
-                              (source / "research" / "QA.md", "QA.md")):
+                              (source / "research" / "QA.md", "QA.md"),
+                              (source / "research" / "EXPANSION_COMPATIBILITY.md", "EXPANSION_COMPATIBILITY.md")):
                 archive.write(src, prefix + name)
             archive.writestr(prefix + "PROVENANCE.json", json.dumps(receipt, indent=2) + "\n")
         receipt["packageSha256"] = digest(zip_path)
