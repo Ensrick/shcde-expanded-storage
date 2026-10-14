@@ -3,3 +3,5 @@ obj/
 _work/
 dist/
 *.user
+__pycache__/
+*.pyc
